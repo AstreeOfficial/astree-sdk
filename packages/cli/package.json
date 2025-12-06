@@ -1,0 +1,18 @@
+{
+  "name": "@astree/cli",
+  "version": "0.0.0",
+  "private": true,
+  "bin": {
+    "astree": "./dist/index.cjs"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs",
+    "test": "vitest",
+    "lint": "eslint . --ext .ts",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "yargs": "17.7.2",
+    "@astree/sdk-js": "workspace:*"
+  }
+}

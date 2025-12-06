@@ -1,0 +1,32 @@
+{
+  "name": "astree-sdk",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Astree SDK monorepo - ZK + Solana developer tooling",
+  "license": "MIT",
+  "scripts": {
+    "bootstrap": "pnpm -w install && pnpm -w build",
+    "build": "pnpm -w -r run build",
+    "test": "pnpm -w -r run test",
+    "lint": "pnpm -w -r run lint",
+    "clean": "pnpm -w -r run clean"
+  },
+  "devDependencies": {
+    "@types/node": "^18.16.0",
+    "eslint": "8.48.0",
+    "eslint-config-prettier": "8.8.0",
+    "prettier": "2.8.8",
+    "tsup": "6.7.0",
+    "typescript": "5.4.2",
+    "vitest": "4.0.15",
+    "@types/jest": "29.5.3",
+    "@types/react": "18.2.25",
+    "@types/react-dom": "18.2.7",
+    "esbuild": "0.19.2",
+    "@testing-library/react": "14.0.0",
+    "@testing-library/jest-dom": "6.0.0",
+    "@testing-library/react-hooks": "8.0.1",
+    "jsdom": "22.1.0",
+    "rimraf": "5.0.0"
+  }
+}
