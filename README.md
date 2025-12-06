@@ -1,5 +1,5 @@
 # Astree SDK (astree-sdk)
-![Astree Banner](public/banner.jpg)
+![Astree Banner](public/banner-astree.jpg)
 Astree SDK is a monorepo that provides developer tooling, libraries, and examples to build
 privacy-preserving, high-performance decentralized applications (dApps) on Solana using
 zero-knowledge proofs (ZK). The repository is organized as pnpm workspaces and is written
